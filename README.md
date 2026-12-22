@@ -23,16 +23,16 @@ I build AI agent teams that run real work, with people stepping in where it coun
 
 ---
 
-### 🔭 Currently Building
+### 🚀 In Production
 
-<!-- CURRENTLY_BUILDING:START -->
-- 🤖 **tsd-services-platform** — Active development *(private)*
-- 🏢 **onlyev** — A repo for all EV agentic marketplace *(private)*
-- 💼 **crewai-trader-v6** — Active development *(private)*
-- ⚡ **tech-mentoring-africa** — Active development *(private)*
-<!-- CURRENTLY_BUILDING:END -->
+- 🏢 **OnlyEV**: EV marketplace with Eve, the AI assistant *(private)*
+- 💼 **Awolyf**: multi agent AI trading desk on CrewAI *(private)*
+- ⚡ **Tech Mentoring Africa**: mentoring platform *(private)*
+- 🤖 **Prestij AI**: works incoming leads and talks with the team in Slack *(private)*
+- 🧰 **TechONE internal workspace**: where staff report and track work *(private)*
+- 🚗 **Lottraq**: SaaS marketplace and dealer operating system run by a team of AI agents *(private)*
 
-<!-- <sub><em>Auto-updated daily by <a href=".github/workflows/update-currently-building.yml">update-currently-building</a></em></sub> -->
+**Shipped:** ✅ **TSD Services platform**, the healthcare staffing portal for TSD Services Ltd (UK)
 
 ---
 
@@ -46,7 +46,7 @@ I build AI agent teams that run real work, with people stepping in where it coun
 
 **Frontend:** React · Next.js · TypeScript · Tailwind CSS · Framer Motion · Vite  
 **Backend:** Node.js · NestJS · Prisma · FastAPI · Laravel · Filament · Python · PHP · C# / .NET  
-**Data and cloud:** PostgreSQL · Supabase · MySQL · Redis · Vercel · Azure · AWS · GitHub Actions
+**Data and cloud:** PostgreSQL · Supabase · MySQL · Azure Cosmos DB · Redis · Vercel · Azure · AWS · GitHub Actions
 **Infrastructure:** Docker · Coolify · Oracle Cloud · DigitalOcean · Hostinger · Nginx · Linux servers I run in production · SSH, VLANs, routing, firewalls  
 **AI / ML:** OpenAI · Anthropic Claude · CrewAI · LangChain · LiteLLM · RAG · Tool calling · Evals · TensorFlow · PyTorch · scikit-learn · XGBoost
 
@@ -79,7 +79,8 @@ I take focused, well-scoped engagements in the areas below. Most projects run 4 
 | 💹 **Fintech** | AI-powered algorithmic trading · Financial dashboards · Auto-execution engines |
 | 🏥 **Health** | Disease detection systems · Healthcare data platforms · Hospital Management |
 | ✈️ **Travel** | Tour booking platforms · Travel agency systems |
-| 💼 **HR** | End-to-end hiring platforms · AI candidate screening |
+| 💼 **HR and recruitment** | End to end hiring platforms · AI candidate screening · Healthcare staffing portals |
+| 🚢 **Shipping** | Shipping company websites · Shipment and order workflows |
 | ⚓ **Marine** | Operational systems and platform engineering |
 | 🛒 **E-commerce (B2B)** | Multi-tenant commerce platforms · Order workflows |
 | 🏘️ **Real Estate / PropTech** | Property platforms · Listings · Tenant systems |
@@ -148,4 +149,4 @@ I take focused, well-scoped engagements in the areas below. Most projects run 4 
   <a href="mailto:philip@sofned.com?subject=Project%20inquiry"><img src="https://img.shields.io/badge/Email-philip%40sofned.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<p align="center"><sub><!-- LAST_UPDATED:START -->Last updated: August 2026<!-- LAST_UPDATED:END --></sub></p>
+<p align="center"><sub><!-- LAST_UPDATED:START -->Last updated: December 2026<!-- LAST_UPDATED:END --></sub></p>
