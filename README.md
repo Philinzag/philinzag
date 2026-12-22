@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Philinzag">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=600&lines=Founder+%2F+Technical+Lead+%40+SOFNED;AI+%2F+Software+Engineer+%26+Tech+Contractor;Shipping+production-grade+platforms;13%2B+years+in+engineering+%E2%80%A2+since+2013" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=600&lines=Founder+%2F+Technical+Lead+%40+SOFNED;I+build+agent+teams+that+run+the+work;Shipping+production-grade+platforms;13%2B+years+in+engineering+%E2%80%A2+since+2013" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,9 +17,9 @@
 
 ### 🚀 About Me
 
-I lead engineering at **[SOFNED](https://sofned.com)** — designing and shipping full-stack platforms across **education, automotive, fintech, health, travel, HR, marine, e-commerce, and real estate**. I've been in engineering since **2013**, taking products from concept to production: architecture, build, deployment, and ongoing systems work.
+I build AI agent teams that run real work, with people stepping in where it counts: supervisors over sub teams, a red team agent that checks the output, and human sign off on risky steps. I run **[SOFNED](https://sofned.com)**, my engineering practice, and have shipped production platforms since **2013** for clients in **education, automotive, e-commerce, shipping, fintech, health, travel and recruitment**.
 
-**Focus areas:** AI-powered systems · PropTech · SaaS platforms · Trading automation · Multi-tenant infrastructure
+**Focus areas:** AI agents and multi agent systems · RAG and tool calling · Evals · SaaS platforms · Production infrastructure
 
 ---
 
@@ -39,25 +39,26 @@ I lead engineering at **[SOFNED](https://sofned.com)** — designing and shippin
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,tailwind,vite,laravel,fastapi,nodejs,python,cs,dotnet&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,tailwind,vite,laravel,fastapi,nodejs,nestjs,prisma,python,cs,dotnet&theme=dark" />
   <br>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,nginx,ubuntu,githubactions,git,linux,vscode,figma&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,supabase,vercel,azure,aws,docker,nginx,ubuntu,githubactions,git,linux,vscode,figma&theme=dark" />
 </p>
 
 **Frontend:** React · Next.js · TypeScript · Tailwind CSS · Framer Motion · Vite  
-**Backend:** FastAPI · Laravel · Node.js · Python · C# / .NET  
-**Database & Infra:** PostgreSQL · MySQL · Redis · Docker · Nginx · GitHub Actions · Ubuntu  
-**AI / ML:** OpenAI · Anthropic Claude · CrewAI · LangChain · LiteLLM · TensorFlow
+**Backend:** Node.js · NestJS · Prisma · FastAPI · Laravel · Filament · Python · PHP · C# / .NET  
+**Data and cloud:** PostgreSQL · Supabase · MySQL · Redis · Vercel · Azure · AWS · GitHub Actions
+**Infrastructure:** Docker · Coolify · Oracle Cloud · DigitalOcean · Hostinger · Nginx · Linux servers I run in production · SSH, VLANs, routing, firewalls  
+**AI / ML:** OpenAI · Anthropic Claude · CrewAI · LangChain · LiteLLM · RAG · Tool calling · Evals · TensorFlow · PyTorch · scikit-learn · XGBoost
 
 ---
 
 ### 🤝 Services
 
-I take focused, well-scoped engagements in the areas below. Most projects run 4–12 weeks; longer retainers available for ongoing systems work.
+I take focused, well-scoped engagements in the areas below. Most projects run 4 to 12 weeks, and longer retainers are available for ongoing systems work.
 
 | Service | What that looks like |
 |---|---|
-| 🤖 **AI / ML Systems** | CrewAI multi-agent workflows · LangChain pipelines · OpenAI & Anthropic Claude integrations · Autonomous trading & ops agents |
+| 🤖 **AI / ML Systems** | Agent teams that run the work · Supervisors, red team checks and human sign off · RAG and tool calling · Evals and monitoring · OpenAI and Anthropic Claude |
 | ⚡ **FastAPI / Python Backends** | Production APIs · Multi-tenant SaaS · Async pipelines · Auth · Stripe & payment integrations · Encrypted credential stores |
 | 💹 **Trading & Fintech Automation** | Algorithmic strategy engines · Broker adapters (MT5 · cTrader · Deriv) · Real-time signals · Risk gates · Telegram bot interfaces |
 | 🌐 **Full-Stack SaaS Builds** | End-to-end product builds: React + TypeScript frontends on FastAPI or Laravel backends · Tailwind + Radix UI · CI/CD · Docker deployments |
