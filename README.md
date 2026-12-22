@@ -46,7 +46,7 @@ I build AI agent teams that run real work, with people stepping in where it coun
 
 **Frontend:** React · Next.js · TypeScript · Tailwind CSS · Framer Motion · Vite  
 **Backend:** Node.js · NestJS · Prisma · FastAPI · Laravel · Filament · Python · PHP · C# / .NET  
-**Data and cloud:** PostgreSQL · Supabase · MySQL · Azure Cosmos DB · Redis · Vercel · Azure · AWS · GitHub Actions
+**Data and cloud:** PostgreSQL · Supabase · MySQL · Azure Cosmos DB · Redis · Vercel · Azure · AWS · GitHub Actions  
 **Infrastructure:** Docker · Coolify · Oracle Cloud · DigitalOcean · Hostinger · Nginx · Linux servers I run in production · SSH, VLANs, routing, firewalls  
 **AI / ML:** OpenAI · Anthropic Claude · CrewAI · LangChain · LiteLLM · RAG · Tool calling · Evals · TensorFlow · PyTorch · scikit-learn · XGBoost
 
