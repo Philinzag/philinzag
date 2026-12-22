@@ -100,7 +100,7 @@ jobs:
               re.DOTALL,
           )
           if not pattern.search(s):
-              raise SystemExit("CURRENTLY_BUILDING markers not found.")
+              print("CURRENTLY_BUILDING markers not found, keeping the hand written list."); raise SystemExit(0)
           s2 = pattern.sub(new_block, s)
           with open('README.md', 'w', encoding='utf-8') as f:
               f.write(s2)
