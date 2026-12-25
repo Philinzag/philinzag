@@ -95,9 +95,9 @@ I take focused, well-scoped engagements in the areas below. Most projects run 4 
 
 <!-- STATS:START -->
 <p align="center">
- <img src="https://img.shields.io/badge/2026%20Commits-16%2C580-22D3EE?style=for-the-badge&logo=git&logoColor=white" alt="2026%20Commits: 16%2C580" />
- <img src="https://img.shields.io/badge/Total%20PRs-4%2C312-22D3EE?style=for-the-badge&logo=github&logoColor=white" alt="Total%20PRs: 4%2C312" />
- <img src="https://img.shields.io/badge/Total%20Issues-4%2C256-22D3EE?style=for-the-badge&logo=githubissues&logoColor=white" alt="Total%20Issues: 4%2C256" />
+ <img src="https://img.shields.io/badge/2026%20Commits-16%2C603-22D3EE?style=for-the-badge&logo=git&logoColor=white" alt="2026%20Commits: 16%2C603" />
+ <img src="https://img.shields.io/badge/Total%20PRs-4%2C318-22D3EE?style=for-the-badge&logo=github&logoColor=white" alt="Total%20PRs: 4%2C318" />
+ <img src="https://img.shields.io/badge/Total%20Issues-4%2C261-22D3EE?style=for-the-badge&logo=githubissues&logoColor=white" alt="Total%20Issues: 4%2C261" />
  <img src="https://img.shields.io/badge/Public%20Repos-13-22D3EE?style=for-the-badge&logo=github&logoColor=white" alt="Public%20Repos: 13" />
  <img src="https://img.shields.io/badge/Stars%20Given-38-22D3EE?style=for-the-badge&logo=starship&logoColor=white" alt="Stars%20Given: 38" />
 </p>
